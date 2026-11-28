@@ -6,7 +6,6 @@ class BrainyardRag < Formula
   sha256 "f47a53bf6d9186196cdc29ad568c1f8695077914b565c2b60b268e53b36f714e"
   version "0.1.0"
 
-  depends_on :macos
   depends_on "node"
   depends_on "git"
   depends_on "grumatic/tap/byj"
@@ -17,11 +16,12 @@ class BrainyardRag < Formula
   end
 
   def caveats
-    <<~EOS
+    s = <<~EOS
       Run it in a project directory, then open the address it prints:
         cd ~/your/project && brainyard-rag
       It listens on 127.0.0.1:3100 (--port, --host to change).
     EOS
+    s
   end
 
   test do
