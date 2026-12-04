@@ -11,6 +11,11 @@ release binaries:
 
 All three are released for macOS (Apple silicon and Intel) and Linux (x86-64).
 
+It also has the web apps built on byj, from brainyard-apps: **Brainyard
+Workbench** (`brainyard-workbench`; see [below](#brainyard-workbench)),
+**Brainyard RAG** (`brainyard-rag`) and **Brainyard Review**
+(`brainyard-review`).
+
 ## Installing
 
 ```bash
@@ -181,9 +186,75 @@ byj-a2a ask URL "a question"          # ask it from the terminal
 byj-a2a mcp --peer NAME=URL           # a remote agent's skills as byj's tools (:mcp-servers)
 ```
 
+## Brainyard Workbench
+
+A web workbench for byj, in the browser on your machine: byj sessions with
+their tool calls, plans, permission requests and checkpoints; terminals;
+the project's files and changes; issues; Build & Preview; the Factory board
+for the apps a project makes; and Claude Code and Codex sessions beside
+byj's. In English and Korean.
+
+**Install** (macOS and Linux):
+
+```bash
+brew install grumatic/tap/brainyard-workbench
+```
+
+It brings what it needs: node, git, byj (0.3.23 or later), byj-share,
+beads (`bd`) and tmux. If the install stops because the tap's byj is older
+than it needs, run `brew update` and install again. On a Mac it also builds
+its menu bar item, which needs the Xcode Command Line Tools
+(`xcode-select --install`). byj must be able to reach a model provider;
+`byj doctor` checks it.
+
+**Run it** in a project, then open the address it prints:
+
+```bash
+cd ~/your/project && brainyard-workbench    # http://127.0.0.1:3000
+brainyard-workbench --port 3600             # another port
+brainyard-workbench ~/other/project         # open another project first
+```
+
+Started in a folder that is no git project, it opens with no project, and
+the sidebar lists the projects byj knows. It listens on 127.0.0.1 only;
+`--host 0.0.0.0` shares it with the network, and with it the agent and its
+shells.
+
+**In the menu bar** (macOS):
+
+```bash
+cd ~/your/project && brainyard-workbench --tray
+```
+
+The item opens the workbench in the browser, stops, starts or restarts it,
+shows its log (`~/Library/Logs/brainyard-workbench.log`) and starts it at
+login. It also keeps it up to date: it checks this tap shortly after it
+starts and every six hours (or on **Check for Updates**), and with **Update
+Automatically** on, the default, it runs `brew upgrade` when no session has
+a turn running and starts the new version in its place. Quit stops the
+workbench.
+
+**Update** by hand, without the menu bar item:
+
+```bash
+brew update && brew upgrade grumatic/tap/brainyard-workbench
+```
+
+Its settings are environment variables, read when it starts: `BYJ_BIN`
+(the byj to run), `BYJ_ACP_ARGS` (e.g. `-p claude-code -m sonnet`),
+`BYJ_PROJECTS` (projects pinned first in the sidebar, comma-separated) and
+`BYJ_WORKBENCH_DATA` (where it keeps its own data, by default
+`~/.brainyard/workbench`). `brainyard-workbench --help` lists its options;
+each release is on this repository's
+[Releases](https://github.com/grumatic/homebrew-tap/releases) page, under
+its `workbench-vX.Y.Z` tag. `brew uninstall brainyard-workbench` removes
+it and leaves its data, and byj's sessions, in place.
+
 ## Where this comes from
 
 The releases and `Formula/*.rb` are published here by brainyard-jolt's release
 workflow — each release copied from the source repository, and the formulae
 written from that copy by its `dev/brew-formula.sh` — and are not edited by
-hand.
+hand. The apps' releases and formulae (`brainyard-workbench`,
+`brainyard-rag`, `brainyard-review`) come the same way from brainyard-apps'
+`dev/app-release.sh`.
