@@ -1,28 +1,28 @@
-# Written by byj's dev/brew-formula.sh from grumatic/homebrew-tap's v0.3.22 release — regenerate it, do not edit.
+# Written by byj's dev/brew-formula.sh from grumatic/homebrew-tap's v0.3.23 release — regenerate it, do not edit.
 class Byj < Formula
   desc "brainyard's agent runtime on jolt"
   homepage "https://github.com/grumatic/homebrew-tap"
-  version "0.3.22"
+  version "0.3.23"
 
   on_macos do
     depends_on "openssl@3"
     on_arm do
-      url "https://github.com/grumatic/homebrew-tap/releases/download/v0.3.22/byj-0.3.22-macos-arm64"
-      sha256 "9078180b8927f1083b91e1b1fe9f5339cecbf12e769955a3be18a43727e9ca4f"
+      url "https://github.com/grumatic/homebrew-tap/releases/download/v0.3.23/byj-0.3.23-macos-arm64"
+      sha256 "581b73d304b612afbe87fd3be560978cb145d35dcceb1aaf22a551c311cb184a"
     end
     on_intel do
-      url "https://github.com/grumatic/homebrew-tap/releases/download/v0.3.22/byj-0.3.22-macos-amd64"
-      sha256 "cb1066d817067a489811be02f7b5e620888de6d01fcc9042e6126c3b2964ba97"
+      url "https://github.com/grumatic/homebrew-tap/releases/download/v0.3.23/byj-0.3.23-macos-amd64"
+      sha256 "e40a94c50a7bb8df40c8dcb6d0608cf44603a302d421ee944aa679c2b25516b8"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/grumatic/homebrew-tap/releases/download/v0.3.22/byj-0.3.22-linux-arm64"
-      sha256 "ef3a35567f22851477f9baad208681a4622fa6210128c4401cbb2e0fb30d8fa3"
+      url "https://github.com/grumatic/homebrew-tap/releases/download/v0.3.23/byj-0.3.23-linux-arm64"
+      sha256 "c8278504c6e84bde9a25a1ba3652ed018a8e0ae75a2789058b7c3e4a4ed2c269"
     end
     on_intel do
-      url "https://github.com/grumatic/homebrew-tap/releases/download/v0.3.22/byj-0.3.22-linux-amd64"
-      sha256 "36486ae5761d95791e2416293c3f880691d7c71fefcaa848d4b273796aafdd33"
+      url "https://github.com/grumatic/homebrew-tap/releases/download/v0.3.23/byj-0.3.23-linux-amd64"
+      sha256 "92b5914eeee5b63de5d39a164b82745ee77ca891264567be2458be67f9df8b0b"
     end
   end
 
@@ -31,6 +31,6 @@ class Byj < Formula
   end
 
   test do
-    assert_match "byj v0.3.22 ", shell_output("#{bin}/byj --version")
+    assert_match "byj v0.3.23 ", shell_output("#{bin}/byj --version")
   end
 end
