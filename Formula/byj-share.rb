@@ -1,29 +1,29 @@
-# Written by Share's dev/share-release.sh from grumatic/homebrew-tap's share-v0.6.1 release — regenerate it, do not edit.
+# Written by Share's dev/share-release.sh from grumatic/homebrew-tap's share-v0.6.2 release — regenerate it, do not edit.
 class ByjShare < Formula
   desc "Shares a byj or Claude Code session through the Brainyard Share relay"
   homepage "https://github.com/grumatic/homebrew-tap"
-  version "0.6.1"
+  version "0.6.2"
 
   depends_on "tmux"
 
   on_macos do
     on_arm do
-      url "https://github.com/grumatic/homebrew-tap/releases/download/share-v0.6.1/byj-share-0.6.1-macos-arm64"
-      sha256 "3622cd90777e9065660e1948e4fb4cbf200b33b514307035b5be6b2ac17f7781"
+      url "https://github.com/grumatic/homebrew-tap/releases/download/share-v0.6.2/byj-share-0.6.2-macos-arm64"
+      sha256 "7adc5014dbcd42bc2f640597547efb109763bbdf9940d0859f50eaf6fd4ebc8e"
     end
     on_intel do
-      url "https://github.com/grumatic/homebrew-tap/releases/download/share-v0.6.1/byj-share-0.6.1-macos-amd64"
-      sha256 "87fc28c0dc3e3ba4da3fa06817462016b081d4cbd03bf17766fba2bbe4c29a7c"
+      url "https://github.com/grumatic/homebrew-tap/releases/download/share-v0.6.2/byj-share-0.6.2-macos-amd64"
+      sha256 "a339e3fa2b17298ea2b9c33c54d50a09abf584bce190d479c3b1d4c53889d64f"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/grumatic/homebrew-tap/releases/download/share-v0.6.1/byj-share-0.6.1-linux-arm64"
-      sha256 "66808850a9cd55558ffecef1f1324ff093e786adef13974b129db6385ecbab48"
+      url "https://github.com/grumatic/homebrew-tap/releases/download/share-v0.6.2/byj-share-0.6.2-linux-arm64"
+      sha256 "5ab44c66d7129b048acfefdd9f1fe1a7a8c78e768b17b0774d42e11723b2bbdc"
     end
     on_intel do
-      url "https://github.com/grumatic/homebrew-tap/releases/download/share-v0.6.1/byj-share-0.6.1-linux-amd64"
-      sha256 "766efe27c4385ce1d9637194cc13c00c0c2f36a84bde375a3f6fa1a6fd2a626a"
+      url "https://github.com/grumatic/homebrew-tap/releases/download/share-v0.6.2/byj-share-0.6.2-linux-amd64"
+      sha256 "748155ea062162340ba6c864aea2a8c03edb53cfb3d114daa3d6612ff338b9ad"
     end
   end
 
@@ -32,6 +32,6 @@ class ByjShare < Formula
   end
 
   test do
-    assert_match "byj-share 0.6.1", shell_output("#{bin}/byj-share version")
+    assert_match "byj-share 0.6.2", shell_output("#{bin}/byj-share version")
   end
 end
