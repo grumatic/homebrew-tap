@@ -1,10 +1,10 @@
-# Written by brainyard-apps' dev/app-release.sh from grumatic/homebrew-tap's workbench-v0.3.4 release — regenerate it, do not edit.
+# Written by brainyard-apps' dev/app-release.sh from grumatic/homebrew-tap's workbench-v0.3.5 release — regenerate it, do not edit.
 class BrainyardWorkbench < Formula
   desc "Web workbench for byj, the coding agent: sessions, terminals, files and changes"
   homepage "https://github.com/grumatic/homebrew-tap"
-  url "https://github.com/grumatic/homebrew-tap/releases/download/workbench-v0.3.4/brainyard-workbench-0.3.4.tar.gz"
-  sha256 "3ff3ff0c0c81f6cbed3fcf124d6c2a0ce42d74f6a9d2e4394427d320290791a5"
-  version "0.3.4"
+  url "https://github.com/grumatic/homebrew-tap/releases/download/workbench-v0.3.5/brainyard-workbench-0.3.5.tar.gz"
+  sha256 "70d8e5b7c709be60f692dfc640786beee1de9c357d7cc7766c39d88b138faa5f"
+  version "0.3.5"
 
   depends_on "node"
   depends_on "git"
@@ -38,6 +38,6 @@ class BrainyardWorkbench < Formula
   end
 
   test do
-    assert_match "brainyard-workbench 0.3.4", shell_output("#{bin}/brainyard-workbench --version")
+    assert_match "brainyard-workbench 0.3.5", shell_output("#{bin}/brainyard-workbench --version")
   end
 end
