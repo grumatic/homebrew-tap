@@ -1,27 +1,27 @@
-# Written by Share's dev/share-release.sh from grumatic/homebrew-tap's share-v0.6.8 release — regenerate it, do not edit.
+# Written by Share's dev/share-release.sh from grumatic/homebrew-tap's share-v0.6.9 release — regenerate it, do not edit.
 class ByjA2a < Formula
   desc "byj's agents over the Agent2Agent protocol, and remote agents as byj's tools"
   homepage "https://github.com/grumatic/homebrew-tap"
-  version "0.6.8"
+  version "0.6.9"
 
   on_macos do
     on_arm do
-      url "https://github.com/grumatic/homebrew-tap/releases/download/share-v0.6.8/byj-a2a-0.6.8-macos-arm64"
-      sha256 "3907aa9b53951036e38493d850b2133184d2d15c6e91fefa6bcbc92ca2d7b330"
+      url "https://github.com/grumatic/homebrew-tap/releases/download/share-v0.6.9/byj-a2a-0.6.9-macos-arm64"
+      sha256 "68a8a1ac18dc47b4c6ee009763ec708943c08c5835dcbb164fdb2a83acb4d896"
     end
     on_intel do
-      url "https://github.com/grumatic/homebrew-tap/releases/download/share-v0.6.8/byj-a2a-0.6.8-macos-amd64"
-      sha256 "4e3b32338fc7a17a7b41ca6a47c15145c4ecc278b9289781482d32b0c4928248"
+      url "https://github.com/grumatic/homebrew-tap/releases/download/share-v0.6.9/byj-a2a-0.6.9-macos-amd64"
+      sha256 "69f2b7b8dff62f7f04687e4b79146b0ddd4e3a596c6c500fe621ed81c55a6454"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/grumatic/homebrew-tap/releases/download/share-v0.6.8/byj-a2a-0.6.8-linux-arm64"
-      sha256 "e3351094c4beac7a1bb359ae35417e3c9c4a269a999e052e3b0e9eb56b7810fc"
+      url "https://github.com/grumatic/homebrew-tap/releases/download/share-v0.6.9/byj-a2a-0.6.9-linux-arm64"
+      sha256 "546d7aa405b10ffc4552befb659c60131bffd39aa9f04dcd4d50ba128e3b87ed"
     end
     on_intel do
-      url "https://github.com/grumatic/homebrew-tap/releases/download/share-v0.6.8/byj-a2a-0.6.8-linux-amd64"
-      sha256 "3852fa75376acb1bbcc151f323dc192c936a082ee442e69ded8c2cd36f706fdc"
+      url "https://github.com/grumatic/homebrew-tap/releases/download/share-v0.6.9/byj-a2a-0.6.9-linux-amd64"
+      sha256 "46a224ac5d39c1e451269d1b82f6ec9fbbb6ff410f6cc0ff6a92ac24cc82e6fc"
     end
   end
 
@@ -30,6 +30,6 @@ class ByjA2a < Formula
   end
 
   test do
-    assert_match "byj-a2a 0.6.8", shell_output("#{bin}/byj-a2a version")
+    assert_match "byj-a2a 0.6.9", shell_output("#{bin}/byj-a2a version")
   end
 end
